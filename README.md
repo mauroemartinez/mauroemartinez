@@ -101,24 +101,24 @@ I am an Argentine **🤖 Data Analytics & AI Automation Engineer** and **🎓 B.
 
 ### 🤖 AI & Automation
 
-#### [AI-Powered Argentine Macroeconomic Reporting & Mailing Automation](https://github.com/mauroemartinez/RPA-exchange-rate-scraping-automatic-mailing)
+#### [AI-Powered Argentine Macroeconomic Reporting & Mailing Automation](https://github.com/mauroemartinez/macro-argentina-report)
 *Automates Argentina's macro reporting (FX, country risk, interest rates, inflation, debt and Bitcoin) and emails charts, AI-written insights and an executive deck, with input validation, failure alerts and 260+ automated tests. Open source (Apache 2.0).*
 
 * **Stack:** `Python`, `Pandas`, `Playwright`, `httpx`, `Pydantic`, `SQLAlchemy`, `Supabase`, `Gemini API`, `Jinja2`, `Matplotlib`, `Seaborn`, `python-pptx`, `Streamlit`, `Plotly`, `Cloudflare Workers`, `GitHub Actions`, `Streamlit Community Cloud`, `pytest`.
 
 <p align="center">
-  <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fmauroemartinez%2FRPA-exchange-rate-scraping-automatic-mailing%2Freporte-ejecutivo%2FReporte%2520Ejecutivo.pptx">
-    <img src="https://raw.githubusercontent.com/mauroemartinez/RPA-exchange-rate-scraping-automatic-mailing/main/Assets/Presentacion-v2.jpg" alt="Preview of the macroeconomic executive deck" width="100%">
+  <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fmauroemartinez%2Fmacro-argentina-report%2Freporte-ejecutivo%2FReporte%2520Ejecutivo.pptx">
+    <img src="https://raw.githubusercontent.com/mauroemartinez/macro-argentina-report/main/Assets/Presentacion-v2.jpg" alt="Preview of the macroeconomic executive deck" width="100%">
   </a>
 </p>
 <p align="center">
-  <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fmauroemartinez%2FRPA-exchange-rate-scraping-automatic-mailing%2Freporte-ejecutivo%2FReporte%2520Ejecutivo.pptx"><b>▶️ View the latest deck online</b></a>
+  <a href="https://view.officeapps.live.com/op/view.aspx?src=https%3A%2F%2Fraw.githubusercontent.com%2Fmauroemartinez%2Fmacro-argentina-report%2Freporte-ejecutivo%2FReporte%2520Ejecutivo.pptx"><b>▶️ View the latest deck online</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://macro-argentina-globalaize.streamlit.app/?lang=en"><b>📊 Explore the interactive version</b></a>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mauroemartinez/RPA-exchange-rate-scraping-automatic-mailing/main/Assets/Architecture.png" alt="Architecture of the automated macroeconomic reporting pipeline" width="100%">
+  <img src="https://raw.githubusercontent.com/mauroemartinez/macro-argentina-report/main/Assets/Architecture.png" alt="Architecture of the automated macroeconomic reporting pipeline" width="100%">
 </p>
 
 #### [LLM Cost & Quality Bench](https://github.com/mauroemartinez/llm-cost-quality-bench)
