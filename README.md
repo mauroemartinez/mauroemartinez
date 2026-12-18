@@ -204,7 +204,11 @@ I am an Argentine **🤖 Data Analytics & AI Automation Engineer** and **🎓 B.
 
 * 🌐 **Website:** [www.globalaize.com](https://www.globalaize.com)
 * 💼 **LinkedIn:** [/in/mauroemartinez](https://www.linkedin.com/in/mauroemartinez/)
+* 📧 **Email:** [mauro@globalaize.com](mailto:mauro@globalaize.com)
+* 📱 **WhatsApp:** [+54 9 11 5990-9647](https://wa.me/5491159909647?text=Hola%20Mauro%2C%20%C2%BFc%C3%B3mo%20est%C3%A1s%3F%20Vi%20tu%20perfil%20de%20IA%20%2B%20Comex%20en%20GitHub%20y%20me%20gustar%C3%ADa%20contactarte.)
 * 🌍 **Availability:** Open to 100% Remote (Worldwide) or Relocation.
+* ⚖ **Legal:** Argentine & EU Passport Ready (No sponsorship required for EU-based roles).
+* 📍 **Current Location:** Buenos Aires, Argentina.
 
 ---
 
