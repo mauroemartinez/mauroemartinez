@@ -121,14 +121,6 @@ I am an Argentine **🤖 Data Analytics & AI Automation Engineer** and **🎓 B.
   <img src="https://raw.githubusercontent.com/mauroemartinez/macro-argentina-report/main/Assets/Architecture.png" alt="Architecture of the automated macroeconomic reporting pipeline" width="100%">
 </p>
 
-#### [LLM Cost & Quality Bench](https://github.com/mauroemartinez/llm-cost-quality-bench)
-*Measures what an LLM costs and how often it is right on a B2B negotiation task, comparing one big agent with modular agents and validation guards, on 100% synthetic data. Open source (Apache 2.0).*
-* **Stack:** `Python`, `Pydantic`, `Polars`, `Matplotlib`, `httpx`, `pytest`, `GitHub Actions`.
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/mauroemartinez/llm-cost-quality-bench/main/docs/img/film-en-v2.gif" alt="The benchmark in 38 seconds: one big prompt against a modular design with guards, cost against quality" width=85%>
-</p>
-
 #### [Rioplatense Voice Generator](https://github.com/mauroemartinez/generador-de-voces-rioplatenses)
 *Argentine voices that say “sherba”, not “hierba”, generated on an ordinary PC with no graphics card. It checks the accent word by word. On 213 recordings of real people not used to set the rule, that check counted 81% of the Argentine words and none of the Colombian or Peruvian ones. Open source (Apache 2.0).*
 * **Stack:** `Python`, `PyTorch`, `Qwen3-TTS`, `wav2vec2`, `Whisper`, `librosa`, `pytest`, `GitHub Actions`, `GitHub Pages`.
@@ -142,6 +134,14 @@ I am an Argentine **🤖 Data Analytics & AI Automation Engineer** and **🎓 B.
 
 <details>
 <summary><b>More AI & automation projects</b></summary>
+
+#### [LLM Cost & Quality Bench](https://github.com/mauroemartinez/llm-cost-quality-bench)
+*Measures what an LLM costs and how often it is right on a B2B negotiation task, comparing one big agent with modular agents and validation guards, on 100% synthetic data. Open source (Apache 2.0).*
+* **Stack:** `Python`, `Pydantic`, `Polars`, `Matplotlib`, `httpx`, `pytest`, `GitHub Actions`.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mauroemartinez/llm-cost-quality-bench/main/docs/img/film-en-v2.gif" alt="The benchmark in 38 seconds: one big prompt against a modular design with guards, cost against quality" width=85%>
+</p>
 
 #### [Argentine Import Data Toolkit (ARCA)](https://github.com/mauroemartinez/analisis_datos_comex_arca)
 *Downloads every monthly import file published by ARCA into a single Parquet history and queries it by importer, NCM code or free SQL, with tutorial notebooks and a serverless web explorer. Open source (MIT).*
