@@ -20,12 +20,12 @@
     <td align="center" valign="top" width="33%">
       <h4>🚢 SaaS de sourcing internacional<br>Negociaciones automáticas 24/7</h4>
       <h2>~220 cotizaciones/mes</h2>
-      <p align="left">Unos 570 proveedores contactados y 220 cotizaciones por mes. El precio mediano queda 11 % por debajo del publicado, con menos de USD 0,10 de IA por cotización.</p>
+      <p align="left">Unos 570 proveedores contactados y 220 cotizaciones por mes. El precio mediano queda 11 % por debajo del publicado, con menos de USD 1 de IA por cotización.</p>
     </td>
     <td align="center" valign="top" width="33%">
       <h4>🤖 Mercado Libre<br>Respuestas 24/7</h4>
       <h2>97&nbsp;% respondido solo</h2>
-      <p align="left">El 97 % se responde sin intervención humana, las 24 horas. Respuesta mediana: 10 minutos. Costo: 95,8 % menor que la herramienta anterior.</p>
+      <p align="left">El 97 % se responde sin intervención humana, las 24 horas. Respuesta mediana: 10 minutos. Costo: 99 % menor que la herramienta anterior.</p>
     </td>
     <td align="center" valign="top" width="33%">
       <h4>📊 Reporte<br>macroeconómico con IA</h4>
