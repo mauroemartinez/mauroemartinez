@@ -41,7 +41,6 @@
   <a href="#user-content--key-achievements--impact">Achievements</a> |
   <a href="#user-content-%EF%B8%8F-tech-stack">Tech Stack</a> |
   <a href="#user-content--featured-projects">Projects</a> |
-  <a href="#user-content--github-activity--profile-summary">Activity</a> |
   <a href="#user-content--lets-get-in-touch">Contact</a>
 </p>
 
@@ -201,16 +200,6 @@ I am an Argentine **🤖 Data Analytics & AI Automation Engineer** and **🎓 B.
 </p>
 
 </details>
-
----
-
-## 📈 GitHub Activity & Profile Summary
-
-<p align="center">
-  <a href="https://github.com/mauroemartinez?tab=overview">
-    <img src="assets/github-activity.svg" alt="GitHub contribution timeline and profile statistics for Mauro Martinez, with Y-axis labels every 50 contributions" width="100%" />
-  </a>
-</p>
 
 ---
 
