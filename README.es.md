@@ -41,7 +41,6 @@
   <a href="#user-content--logros-clave-e-impacto">Logros</a> |
   <a href="#user-content-%EF%B8%8F-stack-tecnológico">Stack</a> |
   <a href="#user-content--proyectos-destacados">Proyectos</a> |
-  <a href="#user-content--actividad-en-github-y-resumen-del-perfil">Actividad</a> |
   <a href="#user-content--contacto">Contacto</a>
 </p>
 
@@ -201,16 +200,6 @@ Soy argentino, **🤖 Data Analytics & AI Automation Engineer** y **🎓 Licenci
 </p>
 
 </details>
-
----
-
-## 📈 Actividad en GitHub y resumen del perfil
-
-<p align="center">
-  <a href="https://github.com/mauroemartinez?tab=overview">
-    <img src="assets/github-activity.svg" alt="Línea de tiempo de contribuciones en GitHub y estadísticas del perfil de Mauro Martinez, con marcas en el eje Y cada 50 contribuciones" width="100%" />
-  </a>
-</p>
 
 ---
 

@@ -14,15 +14,9 @@
 !assets/microsoft.png
 !assets/proa-latam-logo.jpg
 !assets/sls-global.jpg
-!assets/github-activity.svg
 !assets/linkedin-banner.svg
 !assets/career-timeline.svg
 !assets/career-timeline-es.svg
 !assets/tech-stack-*.svg
 !assets/lang/
 !assets/lang/*.svg
-!scripts/
-!scripts/update_activity.py
-!.github/
-!.github/workflows/
-!.github/workflows/activity.yml
