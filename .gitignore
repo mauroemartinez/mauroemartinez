@@ -2,8 +2,10 @@
 *
 !.gitignore
 !README.md
+!README.es.md
 !assets/
 !assets/profile-banner.svg
+!assets/profile-banner-es.svg
 !assets/globalaize-logo.svg
 !assets/byb-logo.png
 !assets/coteminas-logo.png
@@ -15,6 +17,7 @@
 !assets/github-activity.svg
 !assets/linkedin-banner.svg
 !assets/career-timeline.svg
+!assets/career-timeline-es.svg
 !assets/tech-stack-*.svg
 !assets/lang/
 !assets/lang/*.svg

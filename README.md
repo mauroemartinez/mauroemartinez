@@ -1,3 +1,8 @@
+<p>
+  <a href="https://github.com/mauroemartinez"><img src="assets/lang/en-active.svg" alt="English" height="30"></a>
+  <a href="https://github.com/mauroemartinez/mauroemartinez/blob/main/README.es.md"><img src="assets/lang/es.svg" alt="Leer en español" height="30"></a>
+</p>
+
 <p align="center">
   <img src="assets/profile-banner.svg?v=6" alt="Mauro Martinez: AI automation, analytics and global trade. n8n | Python | Power BI | SQL | Excel. Argentina and EU citizen. AI and data to solve global trade problems." width="100%" />
 </p>
