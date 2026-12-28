@@ -1,3 +1,8 @@
+<p>
+  <a href="https://github.com/mauroemartinez"><img src="assets/lang/en-active.svg" alt="English" height="30"></a>
+  <a href="https://github.com/mauroemartinez/mauroemartinez/blob/main/README.es.md"><img src="assets/lang/es.svg" alt="Leer en español" height="30"></a>
+</p>
+
 <p align="center">
   <img src="assets/profile-banner.svg?v=6" alt="Mauro Martinez: AI automation, analytics and global trade. n8n | Python | Power BI | SQL | Excel. Argentina and EU citizen. AI and data to solve global trade problems." width="100%" />
 </p>
@@ -60,8 +65,8 @@ I am an Argentine **🤖 Data Analytics & AI Automation Engineer** and **🎓 B.
 ## 💪 Key Achievements & Impact
 
 - **Multi-Agent AI Sourcing SaaS:** Turned an internal sourcing workflow into a commercial product. More than 10 specialized agents source and negotiate with suppliers; RAG supports product classification, and a web app builds interactive landed-cost quotations. The operating figures above are from activity since June 2026; AI writes **99.9%** of negotiation messages, including 71% outside Argentine business hours.
-- **Mercado Libre Customer Q&A Bot:** Checks for new questions every five minutes. A monitoring dashboard tracks response times and costs; **51%** of questions arrive at night or on weekends, when the 24/7 automation keeps the queue moving.
-- **AI Cost Optimization:** Cut the monthly AI spend of the international negotiation agents by **96%** by optimizing model usage, splitting agents into modules and adding validation controls, while keeping **95%+ hand-reviewed accuracy** and fixing errors the previous setup made in production. A simple, customizable presentation builder in the web app also replaced AI-generated presentations, cutting that cost to almost zero.
+- **Mercado Libre Customer Q&A Bot:** Checks for new questions every 15 minutes. A monitoring dashboard tracks response times and costs; **51%** of questions arrive at night or on weekends, when the 24/7 automation keeps the queue moving.
+- **AI Cost Optimization:** Cut the AI cost per turn of the international negotiation agents by **95%** by optimizing model usage, splitting agents into modules and adding validation controls, while keeping **95%+ hand-reviewed accuracy** and fixing errors the previous setup made in production. A simple, customizable presentation builder in the web app also replaced AI-generated presentations, cutting that cost to almost zero.
 - **AI-Powered Macroeconomic Reporting:** Python calculates the indicators and Gemini writes the commentary. Input validation and failure alerts protect the weekday pipeline as it tracks FX, country risk, interest rates, inflation, debt, and Bitcoin.
 - **Self-Service Analytics for Microsoft:** Reduced operational workload for Microsoft's global sales team by deploying a self-service `Power BI` solution, eliminating manual email-based queries (100% English-led role).
 
