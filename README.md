@@ -15,17 +15,17 @@
     <td align="center" valign="top" width="33%">
       <h3>🚢 GlobalAIze<br>International Sourcing SaaS | 24/7</h3>
       <h2>~220 quotes a month</h2>
-      <p align="left">10+ AI agents contact about 570 Chinese suppliers a month, write 99.9% of the messages and get prices 11% below list, with AI costs under USD 0.10 per quote.</p>
+      <p align="left">About 570 supplier contacts and 220 quotes a month. Median quotes are 11% below list; AI costs stay under USD 0.10 per quote.</p>
     </td>
     <td align="center" valign="top" width="33%">
       <h3>🤖 Mercado Libre<br>24/7 Customer Q&amp;A Automation</h3>
       <h2>97% auto-answered</h2>
-      <p align="left">Answers buyer questions in 10 minutes (median), day and night, with no human intervention 97% of the time, at 95.8% less than the previous tool.</p>
+      <p align="left">97% answered automatically, 24/7. Median response: 10 minutes. Cost: 95.8% below the previous tool.</p>
     </td>
     <td align="center" valign="top" width="33%">
       <h3>📊 AI-Powered<br>Macroeconomic Reporting</h3>
       <h2>Runs itself in the cloud</h2>
-      <p align="left">Every business day it scrapes and validates the data and emails <strong>7 charts with AI conclusions + 9 slides</strong>, with no human intervention and zero running cost.</p>
+      <p align="left">Every business day: <strong>7 charts + a 9-slide deck</strong>, emailed automatically. It currently runs within free-tier allowances.</p>
     </td>
   </tr>
 </table>
@@ -59,10 +59,10 @@ I am an Argentine **🤖 Data Analytics & AI Automation Engineer** and **🎓 B.
 
 ## 💪 Key Achievements & Impact
 
-- **Multi-Agent AI Sourcing SaaS:** Built an internal sourcing system and commercialized it as a SaaS offering operating **24/7**. Its 10+ AI agents find and negotiate with Chinese suppliers, support product classification through RAG, and generate interactive landed-cost quotations, while a web app and dashboard track key metrics, including costs. Since June 2026 it has contacted **about 570 suppliers and secured about 220 quotations a month**, at a median price **11% below the supplier's own listed price**. AI writes **99.9%** of the negotiation messages, 71% of them outside Argentine business hours while China is at work, with **AI costs under USD 0.10 per quotation**: the work of more than two people for under 2% of the cost of one entry-level employee in Argentina (estimate).
-- **Mercado Libre Customer Q&A Bot:** Answers buyer questions **24/7**, checking every five minutes, with **97% answered without human intervention** and a median response time of **10 minutes**. 51% of questions arrive at night or on weekends and still get answered. The bot costs **95.8% less than the previous tool**, with AI usage at about USD 2 per month. A dashboard tracks response times and costs.
+- **Multi-Agent AI Sourcing SaaS:** Turned an internal sourcing workflow into a commercial product. More than 10 specialized agents source and negotiate with suppliers; RAG supports product classification, and a web app builds interactive landed-cost quotations. The operating figures above are from activity since June 2026; AI writes **99.9%** of negotiation messages, including 71% outside Argentine business hours.
+- **Mercado Libre Customer Q&A Bot:** Checks for new questions every five minutes. A monitoring dashboard tracks response times and costs; **51%** of questions arrive at night or on weekends, when the 24/7 automation keeps the queue moving.
 - **AI Cost Optimization:** Cut the monthly AI spend of the international negotiation agents by **96%** by optimizing model usage, splitting agents into modules and adding validation controls, while keeping **95%+ hand-reviewed accuracy** and fixing errors the previous setup made in production. A simple, customizable presentation builder in the web app also replaced AI-generated presentations, cutting that cost to almost zero.
-- **AI-Powered Macroeconomic Reporting:** Built a **fully automated cloud pipeline** tracking **FX rates, country risk, interest rates, inflation, debt, and Bitcoin**, then emailing seven charts with AI-written insights and a nine-slide executive deck. Python calculates the indicators; Gemini writes the analysis.
+- **AI-Powered Macroeconomic Reporting:** Python calculates the indicators and Gemini writes the commentary. Input validation and failure alerts protect the weekday pipeline as it tracks FX, country risk, interest rates, inflation, debt, and Bitcoin.
 - **Self-Service Analytics for Microsoft:** Reduced operational workload for Microsoft's global sales team by deploying a self-service `Power BI` solution, eliminating manual email-based queries (100% English-led role).
 
 <details>
