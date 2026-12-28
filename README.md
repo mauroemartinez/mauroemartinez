@@ -13,12 +13,12 @@
 <table width="100%">
   <tr>
     <td align="center" valign="top" width="33%">
-      <h3>🚢 GlobalAIze<br>International Sourcing SaaS | 24/7</h3>
+      <h3>🚢 24/7 International<br>Sourcing SaaS</h3>
       <h2>~220 quotes a month</h2>
       <p align="left">About 570 supplier contacts and 220 quotes a month. Median quotes are 11% below list; AI costs stay under USD 0.10 per quote.</p>
     </td>
     <td align="center" valign="top" width="33%">
-      <h3>🤖 Mercado Libre<br>24/7 Customer Q&amp;A Automation</h3>
+      <h3>🤖 Mercado Libre<br>24/7 Q&amp;A</h3>
       <h2>97% auto-answered</h2>
       <p align="left">97% answered automatically, 24/7. Median response: 10 minutes. Cost: 95.8% below the previous tool.</p>
     </td>
