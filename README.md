@@ -129,6 +129,17 @@ I am an Argentine **🤖 Data Analytics & AI Automation Engineer** and **🎓 B.
   <img src="https://raw.githubusercontent.com/mauroemartinez/llm-cost-quality-bench/main/docs/img/film-en-v2.gif" alt="The benchmark in 38 seconds: one big prompt against a modular design with guards, cost against quality" width=85%>
 </p>
 
+#### [Rioplatense Voice Generator](https://github.com/mauroemartinez/generador-de-voces-rioplatenses)
+*Argentine voices that say “sherba”, not “hierba”, generated on an ordinary PC with no graphics card. It checks the accent word by word. On 213 recordings of real people not used to set the rule, that check counted 81% of the Argentine words and none of the Colombian or Peruvian ones. Open source (Apache 2.0).*
+* **Stack:** `Python`, `PyTorch`, `Qwen3-TTS`, `wav2vec2`, `Whisper`, `librosa`, `pytest`, `GitHub Actions`, `GitHub Pages`.
+* **Listen to the voices:** [mauroemartinez.github.io/generador-de-voces-rioplatenses](https://mauroemartinez.github.io/generador-de-voces-rioplatenses/en.html)
+
+<p align="center">
+  <a href="https://mauroemartinez.github.io/generador-de-voces-rioplatenses/en.html">
+    <img src="https://raw.githubusercontent.com/mauroemartinez/generador-de-voces-rioplatenses/main/docs/preview-en.svg" alt="The model says la hierba when the accent is described and la sherba when it hears an Argentine person" width=85%>
+  </a>
+</p>
+
 <details>
 <summary><b>More AI & automation projects</b></summary>
 
